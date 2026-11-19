@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mot-watermarking"
+version = "0.1.0"
+description = "Joint token watermarking for diffusion language models via multi-marginal optimal transport"
+readme = "README.md"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "assets/Apache-2.0.txt", "assets/figure1-NOTICE.txt"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "torch>=2.5,<3"]
+
+[project.scripts]
+mot-generate = "watermarking.cli:generate_main"
+mot-detect = "watermarking.cli:detect_main"
+mot-evaluate = "watermarking.cli:evaluate_main"
+
+[project.optional-dependencies]
+models = ["transformers==5.2.0", "accelerate>=0.26,<2"]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1", "pyright>=1.1.400,<2"]
+
+[tool.setuptools.packages.find]
+include = ["watermarking*"]
+
+[tool.setuptools.data-files]
+"share/mot-watermarking" = [
+    "README.md", "USAGE.md", "generate.py", "detect.py", "evaluate.py",
+]
+"share/mot-watermarking/assets" = [
+    "assets/*.svg", "assets/*.png", "assets/*.pdf", "assets/*.txt",
+]
+"share/mot-watermarking/tests" = ["tests/release_prompts.jsonl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 79
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.pyright]
+include = ["watermarking"]
+typeCheckingMode = "basic"
+pythonVersion = "3.10"

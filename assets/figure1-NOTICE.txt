@@ -1,0 +1,18 @@
+Noto Emoji image assets
+Copyright 2013 Google, Inc. All Rights Reserved.
+
+Source: https://github.com/googlefonts/noto-emoji
+Revision: 06121655d0e82f9cae6e7ba6feed4fa6fdbfc2a4
+
+key.png is the unmodified 2D/png/512/emoji_u1f511.png.
+magnifying-glass.png is the unmodified 2D/png/512/emoji_u1f50d.png.
+wave.png is the unmodified 2D/png/512/emoji_u1f30a.png.
+robot.png is the unmodified 2D/png/512/emoji_u1f916.png.
+human-silhouette.png is the unmodified 2D/png/512/emoji_u1f464.png.
+
+The image resources are licensed under the Apache License, Version 2.0,
+as stated in the upstream README.md and 2D/svg/LICENSE.
+The license is included in LICENSE-2.0.txt.
+
+These fixed images are embedded in the standalone TeX preview so that
+emoji rendering does not depend on locally installed color fonts.

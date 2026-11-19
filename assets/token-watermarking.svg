@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="754" viewBox="0 0 1800 754">
+<title>Token-level preferences and an illustrative Chain</title>
+<desc>The identical eight-word sentence is aligned in four rows. Unwatermarked has neutral boxes. KGW token-level has a binary subset of token preferences. HeavyWater token-level has varying token preferences, not a greenlist. TIDEmark shows a Chain of exactly seven undirected adjacent-word links joining eight word nodes. No nonadjacent links are shown. Token shades and edge intensities are illustrative, not measurements, model outputs, or generation order.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#243747">
+<text x="64" y="106" font-size="31" fill="#243747" font-weight="700" text-anchor="start" >Unwatermarked</text>
+<g data-row="0" data-sentence="Blue light scatters more strongly than red light.">
+<rect x="530" y="54" width="120" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="0"/>
+<text x="590.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="0">Blue</text>
+<rect x="668" y="54" width="120" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="1"/>
+<text x="728.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="1">light</text>
+<rect x="806" y="54" width="164" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="2"/>
+<text x="888.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="2">scatters</text>
+<rect x="988" y="54" width="120" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="3"/>
+<text x="1048.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="3">more</text>
+<rect x="1126" y="54" width="170" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="4"/>
+<text x="1211.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="4">strongly</text>
+<rect x="1314" y="54" width="114" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="5"/>
+<text x="1371.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="5">than</text>
+<rect x="1446" y="54" width="102" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="6"/>
+<text x="1497.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="6">red</text>
+<rect x="1566" y="54" width="120" height="82" rx="12" fill="white" stroke="#D0D9DF" stroke-width="2" data-token="7"/>
+<text x="1626.0" y="106.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="7">light.</text>
+</g>
+<text x="64" y="240" font-size="31" fill="#243747" font-weight="700" text-anchor="start" >KGW · token-level</text>
+<g data-row="1" data-sentence="Blue light scatters more strongly than red light.">
+<rect x="530" y="188" width="120" height="82" rx="12" fill="#E1F2E6" stroke="#79A88D" stroke-width="2" data-token="0"/>
+<text x="590.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="0">Blue</text>
+<rect x="668" y="188" width="120" height="82" rx="12" fill="#FBE6E6" stroke="#C98F8F" stroke-width="2" data-token="1"/>
+<text x="728.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="1">light</text>
+<rect x="806" y="188" width="164" height="82" rx="12" fill="#FBE6E6" stroke="#C98F8F" stroke-width="2" data-token="2"/>
+<text x="888.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="2">scatters</text>
+<rect x="988" y="188" width="120" height="82" rx="12" fill="#E1F2E6" stroke="#79A88D" stroke-width="2" data-token="3"/>
+<text x="1048.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="3">more</text>
+<rect x="1126" y="188" width="170" height="82" rx="12" fill="#FBE6E6" stroke="#C98F8F" stroke-width="2" data-token="4"/>
+<text x="1211.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="4">strongly</text>
+<rect x="1314" y="188" width="114" height="82" rx="12" fill="#FBE6E6" stroke="#C98F8F" stroke-width="2" data-token="5"/>
+<text x="1371.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="5">than</text>
+<rect x="1446" y="188" width="102" height="82" rx="12" fill="#E1F2E6" stroke="#79A88D" stroke-width="2" data-token="6"/>
+<text x="1497.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="6">red</text>
+<rect x="1566" y="188" width="120" height="82" rx="12" fill="#FBE6E6" stroke="#C98F8F" stroke-width="2" data-token="7"/>
+<text x="1626.0" y="240.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="7">light.</text>
+</g>
+<text x="64" y="374" font-size="31" fill="#243747" font-weight="700" text-anchor="start" >HeavyWater · token-level</text>
+<g data-row="2" data-sentence="Blue light scatters more strongly than red light.">
+<rect x="530" y="322" width="120" height="82" rx="12" fill="#FBF8F2" stroke="#C8AB84" stroke-width="2" data-token="0"/>
+<text x="590.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="0">Blue</text>
+<rect x="668" y="322" width="120" height="82" rx="12" fill="#EFE0CA" stroke="#C8AB84" stroke-width="2" data-token="1"/>
+<text x="728.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="1">light</text>
+<rect x="806" y="322" width="164" height="82" rx="12" fill="#FBF8F2" stroke="#C8AB84" stroke-width="2" data-token="2"/>
+<text x="888.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="2">scatters</text>
+<rect x="988" y="322" width="120" height="82" rx="12" fill="#F5EBDD" stroke="#C8AB84" stroke-width="2" data-token="3"/>
+<text x="1048.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="3">more</text>
+<rect x="1126" y="322" width="170" height="82" rx="12" fill="#E6CFAC" stroke="#C8AB84" stroke-width="2" data-token="4"/>
+<text x="1211.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="4">strongly</text>
+<rect x="1314" y="322" width="114" height="82" rx="12" fill="#FBF8F2" stroke="#C8AB84" stroke-width="2" data-token="5"/>
+<text x="1371.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="5">than</text>
+<rect x="1446" y="322" width="102" height="82" rx="12" fill="#EFE0CA" stroke="#C8AB84" stroke-width="2" data-token="6"/>
+<text x="1497.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="6">red</text>
+<rect x="1566" y="322" width="120" height="82" rx="12" fill="#F5EBDD" stroke="#C8AB84" stroke-width="2" data-token="7"/>
+<text x="1626.0" y="374.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="7">light.</text>
+</g>
+<rect x="504" y="454" width="1252" height="274" rx="18" fill="#F0F7F5" stroke="none" stroke-width="2" />
+<text x="64" y="672" font-size="31" fill="#286F68" font-weight="700" text-anchor="start" >TIDEmark · Chain</text>
+<g data-row="3" data-sentence="Blue light scatters more strongly than red light.">
+<rect x="530" y="620" width="120" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="0"/>
+<text x="590.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="0">Blue</text>
+<rect x="668" y="620" width="120" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="1"/>
+<text x="728.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="1">light</text>
+<rect x="806" y="620" width="164" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="2"/>
+<text x="888.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="2">scatters</text>
+<rect x="988" y="620" width="120" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="3"/>
+<text x="1048.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="3">more</text>
+<rect x="1126" y="620" width="170" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="4"/>
+<text x="1211.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="4">strongly</text>
+<rect x="1314" y="620" width="114" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="5"/>
+<text x="1371.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="5">than</text>
+<rect x="1446" y="620" width="102" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="6"/>
+<text x="1497.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="6">red</text>
+<rect x="1566" y="620" width="120" height="82" rx="12" fill="white" stroke="#8BB4AB" stroke-width="2" data-token="7"/>
+<text x="1626.0" y="672.2" font-size="32" fill="#243747" font-weight="400" text-anchor="middle" data-word="7">light.</text>
+</g>
+<g data-graph="undirected-word-chain" fill="none">
+<path d="M590.0 620 Q659.0 468 728.0 620" stroke="#BE995F" stroke-width="2.5" stroke-linecap="round" data-edge="0-1" data-apex="544"/>
+<path d="M728.0 620 Q808.0 468 888.0 620" stroke="#54320D" stroke-width="5" stroke-linecap="round" data-edge="1-2" data-apex="544"/>
+<path d="M888.0 620 Q968.0 468 1048.0 620" stroke="#805319" stroke-width="4.25" stroke-linecap="round" data-edge="2-3" data-apex="544"/>
+<path d="M1048.0 620 Q1129.5 468 1211.0 620" stroke="#A67C38" stroke-width="3.25" stroke-linecap="round" data-edge="3-4" data-apex="544"/>
+<path d="M1211.0 620 Q1291.0 468 1371.0 620" stroke="#BE995F" stroke-width="2.5" stroke-linecap="round" data-edge="4-5" data-apex="544"/>
+<path d="M1371.0 620 Q1434.0 468 1497.0 620" stroke="#54320D" stroke-width="5" stroke-linecap="round" data-edge="5-6" data-apex="544"/>
+<path d="M1497.0 620 Q1561.5 468 1626.0 620" stroke="#805319" stroke-width="4.25" stroke-linecap="round" data-edge="6-7" data-apex="544"/>
+<circle cx="590.0" cy="620" r="6" fill="#94652D" data-node="0"/>
+<circle cx="728.0" cy="620" r="6" fill="#94652D" data-node="1"/>
+<circle cx="888.0" cy="620" r="6" fill="#94652D" data-node="2"/>
+<circle cx="1048.0" cy="620" r="6" fill="#94652D" data-node="3"/>
+<circle cx="1211.0" cy="620" r="6" fill="#94652D" data-node="4"/>
+<circle cx="1371.0" cy="620" r="6" fill="#94652D" data-node="5"/>
+<circle cx="1497.0" cy="620" r="6" fill="#94652D" data-node="6"/>
+<circle cx="1626.0" cy="620" r="6" fill="#94652D" data-node="7"/>
+</g>
+</g></svg>
