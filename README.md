@@ -34,7 +34,7 @@ through a tree-structured interaction graph, combining belief propagation
 
 **Figure 1: TIDEmark: joint watermarking and detection.** The dLLM supplies
 recorded token distributions $p_1,\ldots,p_7$. TIDEmark uses Sinkhorn with BP
-to fit a joint coupling across all watermark states, favoring high watermark
+to compute a joint coupling across all watermark states, favoring high watermark
 scores. A key-derived state $s$ selects the conditional distribution used for
 joint tree sampling. The detector reuses the key and the block's graph
 structure. The blue and gold curves illustrate unwatermarked and watermarked
@@ -57,13 +57,13 @@ for candidate truncation, numerical residuals and recorded-marginal timing.
 
 ### Detection–quality tradeoff
 
-![Figure 2. Detection–quality tradeoff on Multi-News with LLaDA-Instruct.](assets/figure2.png)
+![Figure 2. Detection–quality tradeoff on LCC with LLaDA-Instruct.](assets/figure2.png)
 
-**TPR@5% versus $\Delta$ROUGE-L on Multi-News (LLaDA-Instruct).**
-$\Delta$ROUGE-L uses the common clean reference of 26.9 minus watermarked
-ROUGE-L, so upper left is better. Gold denotes TIDEmark (ours); Co+tilt and
-Ch+tilt use $\delta=0.25$ and $\delta=0.5$, respectively.
-The dashed line is the frontier of the included displayed point estimates.
+**Figure 2: Detection–quality tradeoff on LCC (LLaDA-Instruct).**
+Lines connect tested TIDEmark settings. Numbers denote post-MOT tilt strength
+$\delta$. Circles and squares indicate token-commit and block-ready insertion,
+respectively. Loss is the decrease in code similarity from the clean reference
+of 58.0. Upper left is better.
 
 <details>
 <summary>Additional experiment: entropy-budget sampling (EB)</summary>
