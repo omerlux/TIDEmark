@@ -1,13 +1,11 @@
-# TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport
+# 🌊 TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport
 
 **Omer Luxembourg, Dor Tsur, Haim H. Permuter**
 
-[Paper (arXiv placeholder)](https://arxiv.org/abs/ARXIV_ID)
+[Paper](https://arxiv.org/pdf/2611.39168)
 | [Usage](USAGE.md)
 | [Citation](#citation)
 | [MIT license](LICENSE)
-
-> Paper link and citation metadata will be updated when the preprint is available.
 
 ## Overview
 
@@ -78,8 +76,7 @@ The experiment uses HumanEval and LLaDA-Instruct.
 
 </details>
 
-[Full experimental setup and results in the paper](https://arxiv.org/abs/ARXIV_ID)
-*(arXiv link placeholder)*.
+[Full experimental setup and results in the paper](https://arxiv.org/pdf/2611.39168).
 
 ## Quick start
 
@@ -105,8 +102,7 @@ forests, clean controls, calibration, optional baselines and all flags.
 
 ## References
 
-- **TIDEmark preprint:** [arXiv:ARXIV_ID](https://arxiv.org/abs/ARXIV_ID)
-  *(placeholder; replace with the paper's identifier)*.
+- **TIDEmark preprint:** [arXiv:2611.39168](https://arxiv.org/abs/2611.39168).
 - Kirchenbauer et al., [A Watermark for Large Language Models](https://arxiv.org/abs/2301.10226).
 - Gloaguen et al., [Watermarking Diffusion Language Models](https://arxiv.org/abs/2509.24368).
 - [DMark: Order-Agnostic Watermarking for Diffusion Large Language Models](https://arxiv.org/abs/2510.02902).
@@ -114,17 +110,15 @@ forests, clean controls, calibration, optional baselines and all flags.
 
 ## Citation
 
-Replace the marked fields when the preprint is available:
-
 ```bibtex
 @misc{tidemark2026,
   title         = {TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport},
   author        = {Omer Luxembourg and Dor Tsur and Haim H. Permuter},
   year          = {2026},
-  eprint        = {ARXIV_ID},
+  eprint        = {2611.39168},
   archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
-  url           = {https://arxiv.org/abs/ARXIV_ID}
+  primaryClass  = {cs.IT},
+  url           = {https://arxiv.org/abs/2611.39168}
 }
 ```
 
