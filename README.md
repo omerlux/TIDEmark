@@ -100,14 +100,6 @@ equivalent to the three Python entrypoints and work outside the checkout.
 See [usage and evaluation](USAGE.md) for LLaDA 2.1, EB sampling, dilated
 forests, clean controls, calibration, optional baselines and all flags.
 
-## References
-
-- **TIDEmark preprint:** [arXiv:2611.39168](https://arxiv.org/abs/2611.39168).
-- Kirchenbauer et al., [A Watermark for Large Language Models](https://arxiv.org/abs/2301.10226).
-- Gloaguen et al., [Watermarking Diffusion Language Models](https://arxiv.org/abs/2509.24368).
-- [DMark: Order-Agnostic Watermarking for Diffusion Large Language Models](https://arxiv.org/abs/2510.02902).
-- [HeavyWater / SimplexWater implementation](https://github.com/DorTsur/HeavyWater_SimplexWater).
-
 ## Citation
 
 ```bibtex
